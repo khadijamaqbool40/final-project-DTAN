@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Sadaf Resort</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand text-white" href="index.html">Sadaf <span>Resort</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-primary-custom" href="contact.html">Book Now</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-banner">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Contact</li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-padding">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="contact-card h-100">
+              <h4>Get in Touch</h4>
+              <p><i class="fa-solid fa-location-dot me-2 text-primary"></i> 48G9+CVH, RCDC Club Street, Marine Drive, Nagman Ward, Gwadar Old City, Gwadar, 91200, Pakistan</p>
+              <p><i class="fa-solid fa-phone me-2 text-primary"></i> +92 300 1234567</p>
+              <p><i class="fa-solid fa-envelope me-2 text-primary"></i> hello@sadafresort.com</p>
+              <p><i class="fa-solid fa-clock me-2 text-primary"></i> Open 24 Hours</p>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="contact-card">
+              <h4>Send a Message</h4>
+              <form action="php/contact.php" method="post">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <input type="text" class="form-control" name="name" placeholder="Your Name" required />
+                  </div>
+                  <div class="col-md-6">
+                    <input type="email" class="form-control" name="email" placeholder="Your Email" required />
+                  </div>
+                  <div class="col-md-6">
+                    <input type="tel" class="form-control" name="phone" placeholder="Phone Number" required />
+                  </div>
+                  <div class="col-md-6">
+                    <input type="text" class="form-control" name="subject" placeholder="Subject" required />
+                  </div>
+                  <div class="col-12">
+                    <textarea class="form-control" name="message" placeholder="Your message" required></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-primary-custom">Send Message</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding pt-0">
+      <div class="container">
+        <div class="map-frame">
+          <iframe src="https://www.google.com/maps?q=48G9%2BCVH%2C%20RCDC%20Club%20Street%2C%20Marine%20Drive%2C%20Gwadar%2C%20Pakistan&output=embed" width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5>Sadaf Resort</h5>
+          <p>Pen your next coastal escape with us.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Contact</h5>
+          <p>+92 300 1234567</p>
+          <p>hello@sadafresort.com</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright text-center">
+        <p class="mb-0">© <span id="currentYear"></span> Sadaf Resort. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/custom.js"></script>
+</body>
+</html>
